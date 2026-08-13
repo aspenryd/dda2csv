@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Converted output
+*.csv
+
+# Telemetry files, except the small sample the tests use
+*.dda
+!examples/*.dda
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
